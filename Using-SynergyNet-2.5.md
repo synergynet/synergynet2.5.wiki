@@ -5,7 +5,7 @@ SynergyNet is a java-based multi-touch interaction framework which utilises a la
 SynergyNet 2.5 differs from [SynergyNet 3](https://github.com/synergynet/synergynet3) due to its simplified structure. Version 2.5 supports video, a simple app menu and does not require any software in addition to java to run. However, the framework is not as stable as version 3 and lacks support for advanced network abilities such as the use of web-based controls.
 
 ## Running SynergyNet 2.5
-Ensure [java](http://www.java.com/en/) is properly installed on your system (follow [these]() instructions if you have problems on Windows).
+Ensure [java](http://www.java.com/en/) is properly installed on your system (follow [these](https://github.com/synergynet/synergynet2.5/wiki/Setting-up-Java-for-Windows) instructions if you have problems on Windows).
 Download the SynergyNet 2.5 archive from [here]().
 Extract all the contents to the same location.
 Navigate to the folder in the extracted directory which matches your operating system. This folder will contain scripts which will supply the appropriate commands to the SynergyNet jar files.
