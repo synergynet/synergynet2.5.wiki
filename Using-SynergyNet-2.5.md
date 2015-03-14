@@ -4,7 +4,7 @@ SynergyNet 2.5 differs from [SynergyNet 3](https://github.com/synergynet/synergy
 
 ### Running SynergyNet 2.5
 Ensure [java](http://www.java.com/en/) is properly installed on your system (follow [these](https://github.com/synergynet/synergynet2.5/wiki/Setting-up-Java-for-Windows) instructions if you have problems on Windows).
-Download the SynergyNet 2.5 archive from [here]().
+Download the SynergyNet 2.5 archive from [here](https://github.com/synergynet/synergynet2.5/releases/tag/v1.0).
 Extract all the contents to the same location.
 Navigate to the folder in the extracted directory which matches your operating system. This folder will contain scripts which will supply the appropriate commands to the SynergyNet jar files.
 Before running SynergyNet for the first time run the 'Config' script.
