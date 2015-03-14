@@ -1,5 +1,3 @@
-# Setting up Java for Windows
-
 1. Download and install the latest version of the Java Platform, Standard Edition Development Kit .
 2. JDK 1.6 6 is recommended for SynergyNet?.
 3. 32 bit or 64 bit versions are usable.
