@@ -13,4 +13,4 @@ Running the 'SynergyNet Desktop (Teacher)' script will start a version of Synerg
 
 If you wish to use any of the networking applications run the 'Server' script before starting SynergyNet.
 
-Note that the compiled versions of SynergyNet 2.5 are not as stable as running from a [development]() build. There are currently runtime errors which occur when videos or fully 3D environments are rendered.
+Note that the compiled versions of SynergyNet 2.5 are not as stable as running from a [development](https://github.com/synergynet/synergynet2.5/wiki/Developing-with-SynergyNet-2.5) build. There are currently runtime errors which occur when videos or fully 3D environments are rendered.
