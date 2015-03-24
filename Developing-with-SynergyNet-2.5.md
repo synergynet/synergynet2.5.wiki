@@ -28,3 +28,7 @@ By default the `src/main/java/demotableconfiguration.xml` file is used if Synerg
 For example, to use the teachertableconfiguration.xml file under `src/main/java/appsetup` add `appsetup/teachertableconfiguration.xml` to the program arguments when running SynergyNetDesktop.
 
 You can provide your own table configuration documents if needed. Note that if you create an xml file called `personaltableconfiguration.xml` in the `src/main/java/appsetup` folder it will be ignored by svn, allowing you to change your application line up without changing the default allocation of applications when you commit your work.
+
+### Javadocs
+
+The Java API for this project can be found [here](http://synergynet.github.io/synergynet2.5/javadoc/).
